@@ -1,0 +1,13 @@
+{
+  "model": "microsoft/MiniLM-L12-H384-uncased",
+  "best_lr": 5e-05,
+  "accuracy": 0.995,
+  "precision": 0.9915590863952334,
+  "recall": 0.9985,
+  "f1": 0.9950174389636273,
+  "parameters_m": 33.36077,
+  "size_mb": 133.466376,
+  "train_time_s": 738.1006846427917,
+  "inference_ms": 77.5936484336853,
+  "inference_gpu_ms": 4.557681918144226
+}
