@@ -1,0 +1,13 @@
+{
+  "model": "distilbert-base-uncased",
+  "best_lr": 5e-05,
+  "accuracy": 0.99275,
+  "precision": 0.987629886194953,
+  "recall": 0.998,
+  "f1": 0.9927878637154937,
+  "parameters_m": 66.95501,
+  "size_mb": 267.83256,
+  "train_time_s": 774.2211058139801,
+  "inference_ms": 125.8685088157654,
+  "inference_gpu_ms": 8.031042993068695
+}
