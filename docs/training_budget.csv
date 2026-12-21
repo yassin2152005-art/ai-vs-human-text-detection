@@ -1,0 +1,6 @@
+Model,LRs tried,Epochs,Best LR,Batch size,Warmup steps,fp16,Weight decay,Seed,Train time per run (min)
+RoBERTa-base,"2e-5, 5e-5",2,2e-05,16,0,True,0.01,42,7.4
+DeBERTa-v3-small,"1e-5, 2e-5",2,2e-05,16,200,False,0.01,42,16.4
+MiniLM,"5e-5, 1e-4",3,5e-05,16,300,False,0.01,42,12.3
+DistilBERT,"2e-5, 5e-5",2,5e-05,16,200,False,0.01,42,12.9
+ELECTRA-small,"1e-4, 2e-4",3,0.0001,16,300,False,0.01,42,6.5
