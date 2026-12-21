@@ -1,0 +1,13 @@
+{
+  "model": "google/electra-small-discriminator",
+  "best_lr": 0.0001,
+  "accuracy": 0.99075,
+  "precision": 0.9823095823095823,
+  "recall": 0.9995,
+  "f1": 0.9908302354399009,
+  "parameters_m": 13.549314,
+  "size_mb": 54.2212,
+  "train_time_s": 391.5597312450409,
+  "inference_ms": 44.02272939682007,
+  "inference_gpu_ms": 2.347499132156372
+}
