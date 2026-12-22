@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Downloaded model weights (links are in models/README.md)
+/models/*/
+/models/*.zip
+/models/*.download

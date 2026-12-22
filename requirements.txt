@@ -1,0 +1,9 @@
+# API, front end and live client
+-r api/requirements.txt
+
+# Notebooks
+matplotlib
+datasets
+accelerate
+lime
+jupyter
